@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=7">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <meta http-equiv="refresh" content="10">
+    <meta name="description" content="temukan password tersembunyi-01, belajar menjadi CRACKING PASSWORD BASIC">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrackGL-01</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1><span>C</span>rackGL - Lv <span>01</span></h1>
+        <input class="data" id="dataset" type="text" placeholder="* * * * * *" maxlength="10" min="10" required>
+        <p>*<i>dev12</i></p>
+        <div class="button">
+            <button class="except" id="button" onclick="submit()" type="button">SUBMIT</button>
+        </div>
+
+        <footer>
+            <p class="footer">Find the Password ~ <strong>PutLinx</strong></p>
+        </footer>
+    </div>
+    
+    <script>
+        const CORE_TIME_1 = 1000;
+        const CORE_TIME_2 = 500;
+        const CORE_ERR = 'PASSWORD SALAH!';
+        const CORE_BLANK = 'ISI INPUTNYA!';
+        const CORE_VALID = 'PASSWORD DITEMUKAN!\nSelamat lv 1 telah diselesaikan.'
+        const input = document.querySelector('#dataset');
+        const CORE_KEY = 'hs76ku1pb0';
+        setTimeout(() => {console.clear()}, CORE_TIME_1 + 1000);
+        setTimeout(() => {console.info('The Password :', CORE_KEY.repeat(1));}, CORE_TIME_2 + 2000);
+
+        function submit() {
+            if(input.value === CORE_KEY) {
+                window.alert(CORE_VALID);
+                return 0;
+            } if(input.value === '') {
+                window.alert(CORE_BLANK);
+            } else {
+                window.alert(CORE_ERR);
+            }
+        }
+    </script>
+</body>
+</html>
